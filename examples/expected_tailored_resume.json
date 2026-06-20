@@ -1,0 +1,47 @@
+{
+  "updated_resume": {
+    "name": "Alex Johnson",
+    "title": "Senior Frontend Engineer",
+    "professional_summary": "Full-stack engineer focused on frontend performance and scalable React applications. Experienced with TypeScript, React (hooks), Node.js, REST/GraphQL, and testing with Jest. Proven track record improving web performance and collaborating on CI/CD pipelines.",
+    "skills": [
+      "JavaScript (ES6+)",
+      "TypeScript",
+      "React (hooks, context)",
+      "Redux",
+      "Node.js",
+      "REST / GraphQL",
+      "Jest",
+      "React Testing Library",
+      "Web Performance Optimization",
+      "Accessibility (a11y)",
+      "CI/CD",
+      "AWS",
+      "SQL"
+    ],
+    "experience": [
+      {
+        "company": "Tech Co",
+        "role": "Software Engineer",
+        "duration": "2019-2023",
+        "bullets": [
+          "Built performant UI features for internal dashboard using React and TypeScript, improving page load time by 20%.",
+          "Collaborated with backend engineers to design and integrate REST APIs and GraphQL endpoints.",
+          "Implemented unit and integration tests using Jest and React Testing Library to improve release quality."
+        ]
+      }
+    ],
+    "projects": [
+      {
+        "name": "Dashboard",
+        "description": "Built an internal dashboard using React and Node.js to monitor metrics; focused on performance optimization and accessibility improvements."
+      }
+    ],
+    "education": [
+      {
+        "college": "State University",
+        "degree": "B.S. Computer Science",
+        "year": "2018"
+      }
+    ]
+  }
+}

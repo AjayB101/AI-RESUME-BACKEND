@@ -1,0 +1,13 @@
+Senior Frontend Engineer
+
+We are seeking a Senior Frontend Engineer with strong experience building high-scale web applications using modern JavaScript (ES6+), TypeScript, React, and Node.js. Responsibilities include building performant user interfaces, designing REST/GraphQL APIs with backend teams, writing unit and integration tests (Jest), and improving CI/CD pipelines. Experience with web performance optimization, accessibility (a11y), cross-browser compatibility, and AWS is a plus.
+
+Requirements:
+- 5+ years frontend experience
+- Advanced JavaScript (ES6+), TypeScript
+- React (hooks, context), Redux
+- Node.js, REST or GraphQL
+- Testing: Jest, React Testing Library
+- CI/CD, GitHub Actions or similar
+- Web performance and accessibility
+- Excellent communication and collaboration

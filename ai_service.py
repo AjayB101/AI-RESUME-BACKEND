@@ -1,6 +1,8 @@
 import os
+import asyncio
 from dotenv import load_dotenv
 from langchain_groq import ChatGroq
+from typing import Any
 
 from prompts import resume_tailor_prompt
 from schemas import TailoredResumeResponse
@@ -15,10 +17,19 @@ llm = ChatGroq(
 
 structured_llm = llm.with_structured_output(TailoredResumeResponse)
 
-def tailor_resume(jd: str, resume_json: dict):
+
+async def tailor_resume(jd: str, resume_json: dict) -> Any:
+    """Run the resume tailoring chain in a thread to avoid blocking the event loop.
+
+    Returns the structured LLM response object (likely a Pydantic model).
+    """
     chain = resume_tailor_prompt | structured_llm
-    result = chain.invoke({
-        "jd": jd,
-        "resume_json": resume_json
-    })
+
+    def _invoke():
+        return chain.invoke({
+            "jd": jd,
+            "resume_json": resume_json,
+        })
+
+    result = await asyncio.to_thread(_invoke)
     return result
